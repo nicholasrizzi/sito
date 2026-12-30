@@ -33,6 +33,7 @@ Queste sono le certificazioni che ho conseguito. Clicca su un'anteprima per apri
 {{< cert-grid >}}
 {{< certificate pdf="ndi-basics.pdf" title="NDI Basics" date="luglio 2025" >}}
 {{< certificate pdf="ndi-professional.pdf" title="NDI Professional" date="agosto 2026" >}}
+{{< certificate pdf="ndi-designing-perfect-network.pdf" title="Designing the Perfect NDI Network" date="ottobre 2026" >}}
 {{< /cert-grid >}}
 
 # NETGEAR AV / AVIXA
